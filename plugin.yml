@@ -1,0 +1,14 @@
+name: DandelionCoins
+version: 1.0.0
+main: dev.dandelion.coins.DandelionCoins
+api-version: '26.2'
+description: Монеты из одуванчика и руд, у каждой своя ценность от 1 до 1000.
+commands:
+  coin:
+    description: Выдать монету (для админов)
+    usage: /coin <тип> [количество]
+    permission: dandelioncoins.admin
+permissions:
+  dandelioncoins.admin:
+    description: Выдача монет командой
+    default: op
